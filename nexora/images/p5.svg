@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <rect width="480" height="320" fill="#ecfeff"/>
+  <rect x="34" y="28" width="412" height="264" rx="18" fill="#fff"/>
+  <circle cx="56" cy="48" r="5" fill="#fca5a5"/><circle cx="74" cy="48" r="5" fill="#fde68a"/><circle cx="92" cy="48" r="5" fill="#86efac"/>
+  <rect x="50" y="76" width="380" height="1" fill="#e2e8f0"/>
+  <rect x="59" y="98" width="140" height="11" rx="5" fill="#0f766e"/>
+  <rect x="59" y="128" width="157" height="16" rx="8" fill="#164e63"/>
+  <rect x="59" y="153" width="137" height="16" rx="8" fill="#164e63"/>
+  <rect x="59" y="185" width="128" height="8" rx="4" fill="#cbd5e1"/><rect x="59" y="201" width="113" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="59" y="230" width="82" height="27" rx="14" fill="#5eead4"/>
+  <rect x="257" y="98" width="155" height="160" rx="15" fill="#cffafe"/>
+  <circle cx="335" cy="151" r="35" fill="#a5f3fc"/>
+  <path d="M270 231c23-40 48-49 68-18 22-48 44-50 76 18" fill="#67e8f9"/>
+  <path d="M270 244c26-20 50-19 71 0 20-21 45-22 73 0v14H270z" fill="#a7f3d0"/>
+</svg>
